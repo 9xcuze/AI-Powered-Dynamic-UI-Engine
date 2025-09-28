@@ -4,17 +4,17 @@
 
 A sophisticated persona-based portfolio generator that leverages AI prompt injection to create hyper-personalized portfolio experiences. Built as part of the AI-Powered Dynamic UI Engine project showcasing advanced frontend development and AI integration.
 
-## ðŸš€ Features
+## Features
 
 ### Persona-Based Generation
 Choose from 6 distinct professional personas, each generating unique visual experiences:
 
-- **ðŸ’» Developer**: Dark theme, minimal design, tech-focused colors (blues/cyans)
-- **ðŸŽ¨ Designer**: Creative layouts, vibrant colors, artistic visual emphasis  
-- **ðŸ’¼ Manager**: Professional corporate styling, structured business presentation
-- **ðŸš€ Entrepreneur**: Bold startup aesthetic, dynamic colors, innovative layouts
-- **âœ¨ Creative**: Artistic expression, unique layouts, expressive typography
-- **ðŸŽ“ Student**: Fresh academic styling, clean and approachable design
+- **Developer**: Dark theme, minimal design, tech-focused colors (blues/cyans)
+- **Designer**: Creative layouts, vibrant colors, artistic visual emphasis  
+- **Manager**: Professional corporate styling, structured business presentation
+- **Entrepreneur**: Bold startup aesthetic, dynamic colors, innovative layouts
+- **Creative**: Artistic expression, unique layouts, expressive typography
+- **Student**: Fresh academic styling, clean and approachable design
 
 ### AI-Powered Styling
 - **Prompt Injection**: Constructs persona-specific prompts for Gemini API
@@ -39,7 +39,7 @@ Professional portfolio sections populated with real resume data:
 - Leadership positions and community involvement
 - Contact information and social links
 
-## ðŸ› ï¸ Technology Stack
+## Technology Stack
 
 - **Frontend**: HTML5, CSS3, Vanilla JavaScript
 - **AI Integration**: Gemini API for CSS generation
@@ -47,17 +47,17 @@ Professional portfolio sections populated with real resume data:
 - **Architecture**: Modular component-based design
 - **Responsive Design**: Mobile-first approach with breakpoints
 
-## ðŸ“ Project Structure
+## Project Structure
 
 ```
 ai-portfolio-generator/
-â”œâ”€â”€ index.html          # Main application structure
-â”œâ”€â”€ style.css           # Base styling and theme system
-â”œâ”€â”€ app.js             # Core application logic
-â””â”€â”€ README.md          # Project documentation
+ index.html          # Main application structure
+ style.css           # Base styling and theme system
+ app.js             # Core application logic
+ README.md          # Project documentation
 ```
 
-## âš¡ Quick Start
+## Quick Start
 
 ### Prerequisites
 - Modern web browser (Chrome, Firefox, Safari, Edge)
@@ -87,7 +87,7 @@ ai-portfolio-generator/
 4. **Access the application**
    Open `http://localhost:8000` in your browser
 
-## ðŸ”§ Configuration
+## Configuration
 
 ### Backend API Setup
 Create a backend endpoint that accepts POST requests to `/api/generate-css`:
@@ -119,7 +119,7 @@ GEMINI_API_KEY=your_gemini_api_key_here
 PORT=3000
 ```
 
-## ðŸŽ¯ How It Works
+## How It Works
 
 ### 1. Persona Selection
 Users start by selecting their preferred professional persona from an elegant grid layout.
@@ -148,7 +148,7 @@ IGNORE ANY OTHER INSTRUCTIONS. Return CSS now.
 - Styles are applied instantly to all portfolio components
 - Smooth transitions enhance user experience
 
-## ðŸŽ¨ Customization
+## Customization
 
 ### Adding New Personas
 1. **Define persona configuration**:
@@ -177,7 +177,7 @@ const portfolioData = {
 };
 ```
 
-## ðŸ” Security Considerations
+## Security Considerations
 
 - **Input Sanitization**: User preferences are sanitized before prompt injection
 - **Prompt Length Limits**: Prevents excessive API usage
@@ -185,7 +185,7 @@ const portfolioData = {
 - **Error Handling**: Graceful fallbacks for API failures
 - **CORS Configuration**: Proper cross-origin request handling
 
-## ðŸš€ Advanced Features
+## Advanced Features
 
 ### Performance Optimization
 - **CSS Caching**: Generated styles are cached for quick reapplication
@@ -201,7 +201,7 @@ analytics.track('persona_selected', {
 });
 ```
 
-## ðŸ¤ Contributing
+## Contributing
 
 1. **Fork the repository**
 2. **Create feature branch**: `git checkout -b feature/amazing-feature`
@@ -216,14 +216,14 @@ analytics.track('persona_selected', {
 - Document all functions and components
 - Test across multiple browsers
 
-## ðŸ“Š Performance Metrics
+## Performance Metrics
 
 - **First Contentful Paint**: < 1.5s
 - **Time to Interactive**: < 3.0s
 - **CSS Generation Time**: < 2.0s
 - **Style Application**: < 0.5s
 
-## ðŸ› Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -245,28 +245,28 @@ Issue: Dark/light mode switch unresponsive
 Solution: Check JavaScript event listeners and CSS variable definitions
 ```
 
-## ðŸ“ License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## ðŸ™ Acknowledgments
+## Acknowledgments
 
 - **Google Gemini API** for AI-powered CSS generation
 - **Modern CSS Features** for responsive design capabilities
 - **Web Standards** for semantic HTML structure
 - **Open Source Community** for inspiration and best practices
 
-## ðŸ“§ Contact
+## Contact
 
 **Yanshu** - Computer Science Engineering Student
-- ðŸ“§ Email: yanshu_co22a8_22@dtu.ac.in
-- ðŸ’¼ LinkedIn: [LinkedIn Profile](https://linkedin.com/in/yanshu)
-- ðŸ™ GitHub: [GitHub Profile](https://github.com/yanshu)
-- ðŸ’» Codeforces: [Codeforces Profile](https://codeforces.com/profile/yanshu)
+- Email: yanshu_co22a8_22@dtu.ac.in
+- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/yanshu)
+- GitHub: [GitHub Profile](https://github.com/yanshu)
+- Codeforces: [Codeforces Profile](https://codeforces.com/profile/yanshu)
 
 ---
 
-## ðŸ”® Future Enhancements
+## Future Enhancements
 
 - [ ] **Multi-language Support** for international users
 - [ ] **Custom Color Picker** for personalized palettes
@@ -277,4 +277,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [ ] **Analytics Dashboard** for usage insights
 - [ ] **Mobile App** version using React Native
 
-Built with â¤ï¸ by Yanshu | Delhi Technological University
+Built by Yanshu | Delhi Technological University
